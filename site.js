@@ -1,4 +1,4 @@
-/* TRN WEB DESIGNER, site behaviour */
+/* PAVAN CREATOR, site behaviour */
 (function () {
   'use strict';
 

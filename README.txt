@@ -1,4 +1,4 @@
-TRN WEB DESIGNER: portfolio site
+PAVAN CREATOR — portfolio site
 ================================
 
 Static site, deployed from this repo by GitHub Pages (branch main, root).
