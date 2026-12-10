@@ -1,14 +1,24 @@
-PAVAN CREATOR — portfolio website
-=================================
-Files: index.html, styles.css, script.js, assets/
+PAVAN CREATOR — portfolio site
+================================
 
-How to view:
-1. Unzip the folder somewhere on your phone or computer.
-2. Open index.html in a browser (Chrome, Safari, Edge). Everything works offline.
+Static site, deployed from this repo by GitHub Pages (branch main, root).
+Live: https://truvitaldiagnostics-commits.github.io/pavan-creator-site/
 
-To put it online later (not done): upload these files to any free static host
-like Netlify Drop or GitHub Pages. No build step needed.
+Files
+  index.html    home
+  work.html     name art collection + card anatomy
+  motion.html   the Sevalal Maharaj reel, frame by frame
+  about.html    the account
+  contact.html  order channels
+  styles.css    one stylesheet for every page
+  site.js       nav, reveals, lightbox, video player
+  assets/       all media
 
-Content sources: @pavan__creator public profile (bio, tagged name-art posts,
-one analysed reel, his own profile card). No clients or numbers were invented.
-Real Instagram: https://www.instagram.com/pavan__creator?gwpx=eXB5amE0cHYyM2Jl
+Media note
+  All artwork and frames here come from @pavan__creator's public Instagram
+  grid. Name art pieces: Sowjanya, Jyothi, Vennela, Priya, Vyshu.
+  Frames under assets/frame-t*.webp are stills from one reel
+  (Happy Birthday Sevalal Maharaj, 14 Feb 2026) and are shown as a
+  storyboard, not as separate works.
+
+No build step. Edit the HTML, commit, push; Pages redeploys in about a minute.
